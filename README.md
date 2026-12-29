@@ -27,7 +27,6 @@ These professional outcomes were supported by analytics, reporting improvements 
 | Data Analytics | SQL, Python, Excel |
 | Business Intelligence | Power BI, DAX, Power Query |
 | Data Engineering | ETL, Microsoft Fabric, Databricks (exposure) |
-| Databases | PostgreSQL, SQLite |
 | Development Tools | Git, GitHub, Docker |
 | Core Competencies | Data modelling, data quality, KPI analytics, reporting automation |
 
@@ -40,14 +39,6 @@ Analysed workshop operations and delivery performance to identify bottlenecks, m
 ### Backlog Analysis & Reporting Automation
 
 Developed repeatable reporting workflows and analytical insights to support backlog reduction and reduce manual reporting effort.
-
-### RoamFlow — Personal Engineering Project
-
-A travel itinerary planning application currently in development, providing hands-on experience with application architecture, database management and backend development.
-
-**Technology stack:** Python, PostgreSQL, SQLite and Docker.
-
-[View RoamFlow on GitHub](https://github.com/sumeet860/RoamFlow)
 
 ## Portfolio Website
 
@@ -69,4 +60,4 @@ Visit http://localhost:8000.
 
 ---
 
-Professional case studies describe resume-reported outcomes. Confidential employer data and proprietary source code are not included. RoamFlow is an ongoing personal project.
+Professional case studies describe resume-reported outcomes. Confidential employer data and proprietary source code are not included.
